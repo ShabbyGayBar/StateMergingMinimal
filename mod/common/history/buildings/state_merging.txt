@@ -1461,7 +1461,7 @@
                 add_ownership = {
                     country = {
                         country = c:GBR
-                        levels = 60
+                        levels = 85
                     }
                 }
                 reserves = 1
@@ -6236,7 +6236,7 @@
                 add_ownership = {
                     country = {
                         country = c:NET
-                        levels = 15
+                        levels = 19
                     }
                 }
                 reserves = 1
@@ -13150,7 +13150,7 @@
                 add_ownership = {
                     country = {
                         country = c:AUS
-                        levels = 2
+                        levels = 4
                     }
                 }
                 reserves = 1
@@ -21042,7 +21042,7 @@
                 add_ownership = {
                     country = {
                         country = c:MOR
-                        levels = 2
+                        levels = 3
                     }
                 }
                 reserves = 1
@@ -21267,7 +21267,7 @@
                 add_ownership = {
                     country = {
                         country = c:MAS
-                        levels = 2
+                        levels = 3
                     }
                 }
                 reserves = 1
@@ -21438,7 +21438,7 @@
                 add_ownership = {
                     country = {
                         country = c:CON
-                        levels = 2
+                        levels = 3
                     }
                 }
                 reserves = 1
@@ -25700,6 +25700,21 @@
                     pm_open_air_stockyards
                 }
             }
+            create_building = {
+                building = building_explosives_factory
+                add_ownership = {
+                    building = {
+                        type = building_explosives_factory
+                        country = c:USA
+                        levels = 1
+                        region = "STATE_DISTRICT_OF_COLUMBIA"
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_leblanc_process
+                }
+            }
         }
     }
     s:STATE_LOUISIANA = {
@@ -25986,6 +26001,36 @@
                 }
             }
             create_building = {
+                building = building_arms_industry
+                add_ownership = {
+                    building = {
+                        type = building_financial_district
+                        country = c:USA
+                        levels = 1
+                        region = STATE_NEW_YORK
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_muskets
+                    pm_automation_disabled
+                }
+            }
+            create_building = {
+                building = building_munition_plant
+                add_ownership = {
+                    country = {
+                        country = c:USA
+                        levels = 1
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_percussion_caps
+                    pm_automation_disabled
+                }
+            }
+            create_building = {
                 building = building_port
                 add_ownership = {
                     country = {
@@ -26028,26 +26073,6 @@
                     pm_horizontal_drawer_cabinets
                     pm_professional_bureaucrats
                     pm_secular_bureaucrats
-                }
-            }
-            create_building = {
-                building = building_arms_industry
-                add_ownership = {
-                    building = {
-                        type = building_financial_district
-                        country = c:USA
-                        levels = 2
-                        region = STATE_VIRGINIA
-                    }
-                    country = {
-                        country = c:USA
-                        levels = 1
-                    }
-                }
-                reserves = 1
-                activate_production_methods = {
-                    pm_muskets
-                    pm_automation_disabled
                 }
             }
             create_building = {
@@ -27375,6 +27400,20 @@
                     pm_hardwood
                 }
             }
+            create_building = {
+                building = building_arms_industry
+                add_ownership = {
+                    country = {
+                        country = c:USA
+                        levels = 1
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_muskets
+                    pm_automation_disabled
+                }
+            }
         }
     }
     s:STATE_PENNSYLVANIA = {
@@ -27476,20 +27515,6 @@
                     pm_lathe
                     pm_automation_disabled
                     pm_luxury_furniture
-                }
-            }
-            create_building = {
-                building = building_munition_plant
-                add_ownership = {
-                    country = {
-                        country = c:USA
-                        levels = 1
-                    }
-                }
-                reserves = 1
-                activate_production_methods = {
-                    pm_percussion_caps
-                    pm_automation_disabled
                 }
             }
             create_building = {
@@ -27633,21 +27658,6 @@
                 }
             }
             create_building = {
-                building = building_explosives_factory
-                add_ownership = {
-                    building = {
-                        type = building_financial_district
-                        country = c:USA
-                        levels = 1
-                        region = STATE_PENNSYLVANIA
-                    }
-                }
-                reserves = 1
-                activate_production_methods = {
-                    pm_leblanc_process
-                }
-            }
-            create_building = {
                 building = building_motor_industry
                 add_ownership = {
                     company = {
@@ -27764,6 +27774,22 @@
                     pm_no_equipment
                     pm_road_carts
                     pm_hardwood
+                }
+            }
+            create_building = {
+                building = building_arms_industry
+                add_ownership = {
+                    building = {
+                        type = building_financial_district
+                        country = c:USA
+                        levels = 1
+                        region = STATE_NEW_JERSEY
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_muskets
+                    pm_automation_disabled
                 }
             }
         }
@@ -33037,7 +33063,7 @@
                 building = building_rice_farm
                 add_ownership = {
                     building = {
-                        type = building_manor_house
+                        type = building_rice_farm
                         country = c:PRG
                         levels = 2
                         region = STATE_BAJO_PARAGUAY
@@ -33054,7 +33080,7 @@
                 building = building_livestock_ranch
                 add_ownership = {
                     building = {
-                        type = building_manor_house
+                        type = building_livestock_ranch
                         country = c:PRG
                         levels = 1
                         region = STATE_BAJO_PARAGUAY
@@ -33072,7 +33098,7 @@
                 building = building_cotton_plantation
                 add_ownership = {
                     building = {
-                        type = building_manor_house
+                        type = building_cotton_plantation
                         country = c:PRG
                         levels = 1
                         region = STATE_BAJO_PARAGUAY
@@ -33088,7 +33114,7 @@
                 building = building_tobacco_plantation
                 add_ownership = {
                     building = {
-                        type = building_manor_house
+                        type = building_tobacco_plantation
                         country = c:PRG
                         levels = 1
                         region = STATE_BAJO_PARAGUAY
@@ -33104,7 +33130,7 @@
                 building = building_banana_plantation
                 add_ownership = {
                     building = {
-                        type = building_manor_house
+                        type = building_banana_plantation
                         country = c:PRG
                         levels = 1
                         region = STATE_BAJO_PARAGUAY
@@ -34017,6 +34043,21 @@
     }
     s:STATE_RIO_GRANDE_DO_SUL = {
         region_state:PNI = {
+            create_building = {
+                building = building_trade_center
+                add_ownership = {
+                    building = {
+                        type = building_trade_center
+                        country = c:PNI
+                        levels = 1
+                        region = STATE_RIO_GRANDE_DO_SUL
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_trade_center_trade_quantity_limited
+                }
+            }
             create_building = {
                 building = building_livestock_ranch
                 add_ownership = {
@@ -51215,22 +51256,6 @@
                     pm_tools_disabled
                 }
             }
-            create_building = {
-                building = building_fishing_wharf
-                add_ownership = {
-                    building = {
-                        type = building_fishing_wharf
-                        country = c:KAU
-                        levels = 1
-                        region = STATE_SOUTH_AUSTRALIA
-                    }
-                }
-                reserves = 1
-                activate_production_methods = {
-                    pm_simple_fishing
-                    pm_unrefrigerated
-                }
-            }
         }
     }
     s:STATE_WESTERN_AUSTRALIA = {
@@ -51969,6 +51994,19 @@
                     pm_naval_fortification_basic
                 }
             }
+            create_building = {
+                building = building_naval_administration
+                add_ownership = {
+                    country = {
+                        country = c:FIN
+                        levels = 1
+                    }
+                }
+                reserves = 1
+                activate_production_methods = {
+                    pm_simple_sailor_recruitment
+                }
+            }
         }
     }
     s:STATE_WEST_KARELIA = {
@@ -52343,7 +52381,7 @@
                 add_ownership = {
                     country = {
                         country = c:RUS
-                        levels = 14
+                        levels = 22
                     }
                 }
                 reserves = 1
@@ -53452,7 +53490,7 @@
                 add_ownership = {
                     country = {
                         country = c:RUS
-                        levels = 12
+                        levels = 19
                     }
                 }
                 reserves = 1

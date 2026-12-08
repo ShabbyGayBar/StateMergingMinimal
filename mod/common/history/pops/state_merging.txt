@@ -15340,7 +15340,7 @@
                 size = 3572012
             }
             create_pop = {
-                culture = pashtun
+                culture = pathan
                 size = 40102
             }
             create_pop = {
@@ -15418,7 +15418,7 @@
                 size = 14617600
             }
             create_pop = {
-                culture = pashtun
+                culture = pathan
                 size = 20102
             }
             create_pop = {
@@ -15968,7 +15968,7 @@
                 size = 6010
             }
             create_pop = {
-                culture = pashtun
+                culture = pathan
                 religion = sunni
                 size = 9120
             }
@@ -16080,7 +16080,7 @@
                 size = 89339
             }
             create_pop = {
-                culture = pashtun
+                culture = pathan
                 size = 21054
             }
             create_pop = {
